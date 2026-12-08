@@ -1,0 +1,1569 @@
+{
+  "canvas": [
+    1080,
+    1080
+  ],
+  "renderer": "Chrome / Playwright; deviceScaleFactor=1; embedded local fonts; network blocked",
+  "slides": [
+    {
+      "file": "slide_01_hook_1080x1080.png",
+      "svg": "slide_01_hook.svg",
+      "canvas": [
+        1080,
+        1080
+      ],
+      "text_count": 9,
+      "text_bounds_failures": [],
+      "texts": [
+        {
+          "key": "header_tag",
+          "text": "نمو مشروعك",
+          "font": "IBM Plex Sans Arabic",
+          "size": 16,
+          "direction": "rtl",
+          "box": [
+            866.62,
+            79,
+            83.3,
+            24
+          ],
+          "zone": [
+            816,
+            70,
+            1000,
+            110
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_brand",
+          "text": "AETHRA",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            80,
+            982,
+            59.41,
+            18
+          ],
+          "zone": [
+            72,
+            958,
+            250,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_page",
+          "text": "01 / 05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            937.69,
+            982,
+            62.31,
+            18
+          ],
+          "zone": [
+            850,
+            958,
+            1008,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_1",
+          "text": "ليش بعض المشاريع تتعب أكثر…",
+          "font": "IBM Plex Sans Arabic",
+          "size": 54,
+          "direction": "rtl",
+          "box": [
+            303.92,
+            147,
+            684.08,
+            81
+          ],
+          "zone": [
+            88,
+            140,
+            992,
+            236
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_2",
+          "text": "وتوصل أقل؟",
+          "font": "IBM Plex Sans Arabic",
+          "size": 54,
+          "direction": "rtl",
+          "box": [
+            717.67,
+            209,
+            270.33,
+            81
+          ],
+          "zone": [
+            88,
+            204,
+            992,
+            296
+          ],
+          "fits": true
+        },
+        {
+          "key": "subtitle",
+          "text": "الشغل موجود… بس بدون حضور رقمي صح، الفرص بتضيع.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 24,
+          "direction": "rtl",
+          "box": [
+            459.48,
+            290,
+            528.52,
+            36
+          ],
+          "zone": [
+            88,
+            282,
+            992,
+            340
+          ],
+          "fits": true
+        },
+        {
+          "key": "left_badge",
+          "text": "بدون موقع أو تطبيق",
+          "font": "IBM Plex Sans Arabic",
+          "size": 17,
+          "direction": "rtl",
+          "box": [
+            141.7,
+            375,
+            134.88,
+            25
+          ],
+          "zone": [
+            112,
+            366,
+            306,
+            408
+          ],
+          "fits": true
+        },
+        {
+          "key": "right_badge",
+          "text": "بحل رقمي متكامل",
+          "font": "IBM Plex Sans Arabic",
+          "size": 17,
+          "direction": "rtl",
+          "box": [
+            817.27,
+            375,
+            119.72,
+            26
+          ],
+          "zone": [
+            786,
+            366,
+            968,
+            408
+          ],
+          "fits": true
+        },
+        {
+          "key": "swipe_cta",
+          "text": "اسحب وشوف الفرق",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            472.02,
+            882,
+            163.97,
+            32
+          ],
+          "zone": [
+            410,
+            874,
+            690,
+            922
+          ],
+          "fits": true
+        }
+      ]
+    },
+    {
+      "file": "slide_02_pain_1080x1080.png",
+      "svg": "slide_02_pain.svg",
+      "canvas": [
+        1080,
+        1080
+      ],
+      "text_count": 18,
+      "text_bounds_failures": [],
+      "texts": [
+        {
+          "key": "header_tag",
+          "text": "الواقع اليومي",
+          "font": "IBM Plex Sans Arabic",
+          "size": 16,
+          "direction": "rtl",
+          "box": [
+            867.17,
+            79,
+            81.66,
+            24
+          ],
+          "zone": [
+            816,
+            70,
+            1000,
+            110
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_brand",
+          "text": "AETHRA",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            80,
+            982,
+            59.41,
+            18
+          ],
+          "zone": [
+            72,
+            958,
+            250,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_page",
+          "text": "02 / 05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            937.69,
+            982,
+            62.31,
+            18
+          ],
+          "zone": [
+            850,
+            958,
+            1008,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "visual_caption",
+          "text": "رسائل متراكمة وطلبات غير منظمة",
+          "font": "IBM Plex Sans Arabic",
+          "size": 18,
+          "direction": "rtl",
+          "box": [
+            258.78,
+            789,
+            233.22,
+            27
+          ],
+          "zone": [
+            102,
+            774,
+            498,
+            830
+          ],
+          "fits": true
+        },
+        {
+          "key": "eyebrow",
+          "text": "بدون موقع أو تطبيق",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            821.72,
+            175,
+            166.44,
+            32
+          ],
+          "zone": [
+            554,
+            166,
+            992,
+            220
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_1",
+          "text": "تعب مستمر…",
+          "font": "IBM Plex Sans Arabic",
+          "size": 48,
+          "direction": "rtl",
+          "box": [
+            727.5,
+            204,
+            262.15,
+            72
+          ],
+          "zone": [
+            554,
+            200,
+            992,
+            286
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_2",
+          "text": "ونتيجة أقل من جهدك.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 43,
+          "direction": "rtl",
+          "box": [
+            609.84,
+            267,
+            378.16,
+            65
+          ],
+          "zone": [
+            554,
+            260,
+            992,
+            344
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_0",
+          "text": "وصول أقل",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            812.97,
+            385,
+            113.2,
+            40
+          ],
+          "zone": [
+            632,
+            374,
+            934,
+            438
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_0",
+          "text": "01",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            396,
+            17.4,
+            18
+          ],
+          "zone": [
+            576,
+            386,
+            626,
+            424
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_1",
+          "text": "طلبات أبطأ",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            811.19,
+            481,
+            114.81,
+            40
+          ],
+          "zone": [
+            632,
+            470,
+            934,
+            534
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_1",
+          "text": "02",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            492,
+            16.81,
+            18
+          ],
+          "zone": [
+            576,
+            482,
+            626,
+            520
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_2",
+          "text": "فوضى أكثر",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            815.23,
+            577,
+            110.77,
+            40
+          ],
+          "zone": [
+            632,
+            566,
+            934,
+            630
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_2",
+          "text": "03",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            588,
+            16.81,
+            18
+          ],
+          "zone": [
+            576,
+            578,
+            626,
+            616
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_3",
+          "text": "ضغط يومي",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            807.33,
+            673,
+            118.67,
+            41
+          ],
+          "zone": [
+            632,
+            662,
+            934,
+            726
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_3",
+          "text": "04",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            684,
+            17.4,
+            18
+          ],
+          "zone": [
+            576,
+            674,
+            626,
+            712
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_4",
+          "text": "فرص تضيع",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            805.69,
+            769,
+            120.31,
+            40
+          ],
+          "zone": [
+            632,
+            758,
+            934,
+            822
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_4",
+          "text": "05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            780,
+            16.81,
+            18
+          ],
+          "zone": [
+            576,
+            770,
+            626,
+            808
+          ],
+          "fits": true
+        },
+        {
+          "key": "closing",
+          "text": "كل ما كبر الشغل اليدوي، زاد التعب وقلّ التنظيم.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 22,
+          "direction": "rtl",
+          "box": [
+            336.86,
+            879,
+            409.22,
+            34
+          ],
+          "zone": [
+            108,
+            868,
+            972,
+            922
+          ],
+          "fits": true
+        }
+      ]
+    },
+    {
+      "file": "slide_03_solution_1080x1080.png",
+      "svg": "slide_03_solution.svg",
+      "canvas": [
+        1080,
+        1080
+      ],
+      "text_count": 18,
+      "text_bounds_failures": [],
+      "texts": [
+        {
+          "key": "header_tag",
+          "text": "التحوّل الرقمي",
+          "font": "IBM Plex Sans Arabic",
+          "size": 16,
+          "direction": "rtl",
+          "box": [
+            863.73,
+            79,
+            88.53,
+            24
+          ],
+          "zone": [
+            816,
+            70,
+            1000,
+            110
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_brand",
+          "text": "AETHRA",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            80,
+            982,
+            59.41,
+            18
+          ],
+          "zone": [
+            72,
+            958,
+            250,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_page",
+          "text": "03 / 05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            937.69,
+            982,
+            62.31,
+            18
+          ],
+          "zone": [
+            850,
+            958,
+            1008,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "visual_caption",
+          "text": "متجر وتطبيق متصل لإدارة الطلبات",
+          "font": "IBM Plex Sans Arabic",
+          "size": 18,
+          "direction": "rtl",
+          "box": [
+            255.36,
+            789,
+            236.64,
+            27
+          ],
+          "zone": [
+            102,
+            774,
+            498,
+            830
+          ],
+          "fits": true
+        },
+        {
+          "key": "eyebrow",
+          "text": "لما يكون عندك موقع أو تطبيق",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            742.63,
+            175,
+            245.38,
+            32
+          ],
+          "zone": [
+            554,
+            166,
+            992,
+            220
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_1",
+          "text": "نفس المشروع…",
+          "font": "IBM Plex Sans Arabic",
+          "size": 48,
+          "direction": "rtl",
+          "box": [
+            680.36,
+            204,
+            307.64,
+            72
+          ],
+          "zone": [
+            554,
+            200,
+            992,
+            286
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_2",
+          "text": "بس أهدأ وأقوى وأسرع.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 43,
+          "direction": "rtl",
+          "box": [
+            595.63,
+            267,
+            392.38,
+            65
+          ],
+          "zone": [
+            554,
+            260,
+            992,
+            344
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_0",
+          "text": "وصول أعلى",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            802.36,
+            385,
+            123.81,
+            40
+          ],
+          "zone": [
+            632,
+            374,
+            934,
+            438
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_0",
+          "text": "01",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            396,
+            17.4,
+            18
+          ],
+          "zone": [
+            576,
+            386,
+            626,
+            424
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_1",
+          "text": "طلبات أسهل",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            792.42,
+            481,
+            133.58,
+            40
+          ],
+          "zone": [
+            632,
+            470,
+            934,
+            534
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_1",
+          "text": "02",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            492,
+            16.81,
+            18
+          ],
+          "zone": [
+            576,
+            482,
+            626,
+            520
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_2",
+          "text": "تنظيم أفضل",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            793.09,
+            577,
+            134.39,
+            40
+          ],
+          "zone": [
+            632,
+            566,
+            934,
+            630
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_2",
+          "text": "03",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            588,
+            16.81,
+            18
+          ],
+          "zone": [
+            576,
+            578,
+            626,
+            616
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_3",
+          "text": "ثقة أكبر",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            846.83,
+            673,
+            80.66,
+            40
+          ],
+          "zone": [
+            632,
+            662,
+            934,
+            726
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_3",
+          "text": "04",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            684,
+            17.4,
+            18
+          ],
+          "zone": [
+            576,
+            674,
+            626,
+            712
+          ],
+          "fits": true
+        },
+        {
+          "key": "point_4",
+          "text": "نمو أسرع",
+          "font": "IBM Plex Sans Arabic",
+          "size": 27,
+          "direction": "rtl",
+          "box": [
+            830.69,
+            769,
+            95.31,
+            40
+          ],
+          "zone": [
+            632,
+            758,
+            934,
+            822
+          ],
+          "fits": true
+        },
+        {
+          "key": "num_4",
+          "text": "05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            592.59,
+            780,
+            16.81,
+            18
+          ],
+          "zone": [
+            576,
+            770,
+            626,
+            808
+          ],
+          "fits": true
+        },
+        {
+          "key": "closing",
+          "text": "الأدوات الرقمية الصح بترتّب شغلك وبتفتحلك أبواب أكبر.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 22,
+          "direction": "rtl",
+          "box": [
+            302.91,
+            879,
+            474.17,
+            33
+          ],
+          "zone": [
+            108,
+            868,
+            972,
+            922
+          ],
+          "fits": true
+        }
+      ]
+    },
+    {
+      "file": "slide_04_value_1080x1080.png",
+      "svg": "slide_04_value.svg",
+      "canvas": [
+        1080,
+        1080
+      ],
+      "text_count": 22,
+      "text_bounds_failures": [],
+      "texts": [
+        {
+          "key": "header_tag",
+          "text": "القيمة الحقيقية",
+          "font": "IBM Plex Sans Arabic",
+          "size": 16,
+          "direction": "rtl",
+          "box": [
+            860.54,
+            79,
+            94.92,
+            24
+          ],
+          "zone": [
+            816,
+            70,
+            1000,
+            110
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_brand",
+          "text": "AETHRA",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            80,
+            982,
+            59.41,
+            18
+          ],
+          "zone": [
+            72,
+            958,
+            250,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_page",
+          "text": "04 / 05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            937.69,
+            982,
+            62.31,
+            18
+          ],
+          "zone": [
+            850,
+            958,
+            1008,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "eyebrow",
+          "text": "ليش هذا الشي بيفرق معك؟",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            760.22,
+            155,
+            227.78,
+            33
+          ],
+          "zone": [
+            88,
+            146,
+            992,
+            200
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_1",
+          "text": "التقنية الصح",
+          "font": "IBM Plex Sans Arabic",
+          "size": 50,
+          "direction": "rtl",
+          "box": [
+            748.69,
+            184,
+            239.31,
+            75
+          ],
+          "zone": [
+            88,
+            180,
+            992,
+            266
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_2",
+          "text": "بتشتغل عنك، مو ضدك.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 50,
+          "direction": "rtl",
+          "box": [
+            520.64,
+            244,
+            467.36,
+            75
+          ],
+          "zone": [
+            88,
+            240,
+            992,
+            328
+          ],
+          "fits": true
+        },
+        {
+          "key": "flow_0",
+          "text": "عميل يلاقيك",
+          "font": "IBM Plex Sans Arabic",
+          "size": 19,
+          "direction": "rtl",
+          "box": [
+            832.01,
+            405,
+            96.65,
+            29
+          ],
+          "zone": [
+            785,
+            396,
+            975,
+            444
+          ],
+          "fits": true
+        },
+        {
+          "key": "flow_1",
+          "text": "يطلب بسهولة",
+          "font": "IBM Plex Sans Arabic",
+          "size": 19,
+          "direction": "rtl",
+          "box": [
+            601.62,
+            405,
+            103.47,
+            29
+          ],
+          "zone": [
+            558,
+            396,
+            748,
+            444
+          ],
+          "fits": true
+        },
+        {
+          "key": "flow_2",
+          "text": "شغلك يتنظّم",
+          "font": "IBM Plex Sans Arabic",
+          "size": 19,
+          "direction": "rtl",
+          "box": [
+            378.55,
+            405,
+            96.91,
+            29
+          ],
+          "zone": [
+            332,
+            396,
+            522,
+            444
+          ],
+          "fits": true
+        },
+        {
+          "key": "flow_3",
+          "text": "مشروعك يكبر",
+          "font": "IBM Plex Sans Arabic",
+          "size": 19,
+          "direction": "rtl",
+          "box": [
+            148.57,
+            405,
+            101.26,
+            29
+          ],
+          "zone": [
+            105,
+            396,
+            295,
+            444
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_num_0",
+          "text": "01",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            590.59,
+            508,
+            17.4,
+            18
+          ],
+          "zone": [
+            570,
+            496,
+            628,
+            538
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_title_0",
+          "text": "عملاءك يلاقوك أسرع",
+          "font": "IBM Plex Sans Arabic",
+          "size": 29,
+          "direction": "rtl",
+          "box": [
+            731.39,
+            561,
+            232.86,
+            43
+          ],
+          "zone": [
+            572,
+            552,
+            972,
+            614
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_body_0",
+          "text": "وجود واضح قدّام جمهورك بأي وقت.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            679.19,
+            617,
+            284.81,
+            32
+          ],
+          "zone": [
+            572,
+            606,
+            972,
+            670
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_num_1",
+          "text": "02",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            126.59,
+            508,
+            16.81,
+            18
+          ],
+          "zone": [
+            106,
+            496,
+            164,
+            538
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_title_1",
+          "text": "الطلب يصير أسهل",
+          "font": "IBM Plex Sans Arabic",
+          "size": 29,
+          "direction": "rtl",
+          "box": [
+            297.02,
+            561,
+            202.98,
+            43
+          ],
+          "zone": [
+            108,
+            552,
+            508,
+            614
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_body_1",
+          "text": "تصفّح وطلب مباشر بدون رسائل مبعثرة.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            196.3,
+            617,
+            304.39,
+            32
+          ],
+          "zone": [
+            108,
+            606,
+            508,
+            670
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_num_2",
+          "text": "03",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            590.59,
+            738,
+            16.81,
+            18
+          ],
+          "zone": [
+            570,
+            726,
+            628,
+            768
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_title_2",
+          "text": "شغلك يبين باحتراف",
+          "font": "IBM Plex Sans Arabic",
+          "size": 29,
+          "direction": "rtl",
+          "box": [
+            743.59,
+            791,
+            220.65,
+            43
+          ],
+          "zone": [
+            572,
+            782,
+            972,
+            844
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_body_2",
+          "text": "تجربة مرتّبة بتعكس جودة منتجك وخدمتك.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            627.61,
+            847,
+            337.06,
+            32
+          ],
+          "zone": [
+            572,
+            836,
+            972,
+            900
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_num_3",
+          "text": "04",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            126.59,
+            738,
+            17.4,
+            18
+          ],
+          "zone": [
+            106,
+            726,
+            164,
+            768
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_title_3",
+          "text": "وقتك للنمو، مو للفوضى",
+          "font": "IBM Plex Sans Arabic",
+          "size": 29,
+          "direction": "rtl",
+          "box": [
+            231.63,
+            791,
+            268.38,
+            43
+          ],
+          "zone": [
+            108,
+            782,
+            508,
+            844
+          ],
+          "fits": true
+        },
+        {
+          "key": "card_body_3",
+          "text": "تركيز أكبر على التطوير بدل المتابعة اليدوية.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 21,
+          "direction": "rtl",
+          "box": [
+            180.58,
+            847,
+            320.1,
+            32
+          ],
+          "zone": [
+            108,
+            836,
+            508,
+            900
+          ],
+          "fits": true
+        }
+      ]
+    },
+    {
+      "file": "slide_05_cta_1080x1080.png",
+      "svg": "slide_05_cta.svg",
+      "canvas": [
+        1080,
+        1080
+      ],
+      "text_count": 8,
+      "text_bounds_failures": [],
+      "texts": [
+        {
+          "key": "header_tag",
+          "text": "تابعنا للمزيد",
+          "font": "IBM Plex Sans Arabic",
+          "size": 16,
+          "direction": "rtl",
+          "box": [
+            870.48,
+            79,
+            75.59,
+            24
+          ],
+          "zone": [
+            816,
+            70,
+            1000,
+            110
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_brand",
+          "text": "AETHRA",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            80,
+            982,
+            59.41,
+            18
+          ],
+          "zone": [
+            72,
+            958,
+            250,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "footer_page",
+          "text": "05 / 05",
+          "font": "IBM Plex Mono",
+          "size": 14,
+          "direction": "ltr",
+          "box": [
+            937.69,
+            982,
+            62.31,
+            18
+          ],
+          "zone": [
+            850,
+            958,
+            1008,
+            1024
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_1",
+          "text": "إذا بدك شغلك يوصل بشكل أذكى…",
+          "font": "IBM Plex Sans Arabic",
+          "size": 48,
+          "direction": "rtl",
+          "box": [
+            218.04,
+            382,
+            644.64,
+            72
+          ],
+          "zone": [
+            88,
+            376,
+            992,
+            464
+          ],
+          "fits": true
+        },
+        {
+          "key": "title_2",
+          "text": "تابع AETHRA",
+          "font": "IBM Plex Sans Arabic",
+          "size": 56,
+          "direction": "rtl",
+          "box": [
+            389.24,
+            445,
+            302.94,
+            84
+          ],
+          "zone": [
+            88,
+            444,
+            992,
+            540
+          ],
+          "fits": true
+        },
+        {
+          "key": "subtitle",
+          "text": "وشوف كيف المواقع والتطبيقات بتخدم شغلك خطوة بخطوة.",
+          "font": "IBM Plex Sans Arabic",
+          "size": 26,
+          "direction": "rtl",
+          "box": [
+            248.62,
+            538,
+            582.77,
+            39
+          ],
+          "zone": [
+            88,
+            530,
+            992,
+            600
+          ],
+          "fits": true
+        },
+        {
+          "key": "cta_button",
+          "text": "تابع الصفحة الآن",
+          "font": "IBM Plex Sans Arabic",
+          "size": 29,
+          "direction": "rtl",
+          "box": [
+            430.66,
+            653,
+            187.61,
+            43
+          ],
+          "zone": [
+            310,
+            636,
+            626,
+            712
+          ],
+          "fits": true
+        },
+        {
+          "key": "save_note",
+          "text": "احفظ المنشور وشاركه مع صاحب مشروع بيحتاجه",
+          "font": "IBM Plex Sans Arabic",
+          "size": 20,
+          "direction": "rtl",
+          "box": [
+            342.7,
+            779,
+            362.59,
+            30
+          ],
+          "zone": [
+            226,
+            768,
+            760,
+            820
+          ],
+          "fits": true
+        }
+      ]
+    }
+  ]
+}

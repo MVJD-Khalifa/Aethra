@@ -1,0 +1,11 @@
+# تجاهل مجلدات المكتبات الثقيلة
+node_modules/
+
+# تجاهل مجلدات الفيديوهات التي لا تريد رفعها حالياً
+06_Approved_Identity_Production/04_Video/
+01_final_motion_sync/
+
+# تجاهل ملفات الفيديو والصوت الكبيرة
+*.mp4
+*.mov
+*.wav
